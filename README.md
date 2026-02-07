@@ -82,6 +82,7 @@ This ensures:
 ### Create Customer
 
 **POST** `/customers`
+
 ![Postman POST Request](./frontend/src/assets/PostRequest.png)
 
 ---
@@ -89,6 +90,7 @@ This ensures:
 ### Get All Customers
 
 **GET** `/customers`
+
 ![Postman GET Request](./frontend/src/assets/GetRequest.png)
 
 Swagger UI is available at:
@@ -180,6 +182,7 @@ If this application were extended for production use, the following improvements
 * End-to-end tests
 
 ---
+
 
 
 
